@@ -3,6 +3,14 @@
 
 Prototipo de interfaz de control para electrodoméstico y primera iteración de portafolio web personal.
 
+## Demo
+
+[![Recorrido por la lámina de producto de la interfaz juguera](demo/demo.gif)](demo/demo.mp4)
+
+[Ver el video completo (MP4)](demo/demo.mp4)
+
+_Recorrido animado por la lámina de producto (P1 int..png)._
+
 ## Descripción
 Este proyecto corresponde al primer ejercicio práctico del ramo, centrado en la exploración inicial de la librería **p5.js** e integración de herramientas de **Inteligencia Artificial** como apoyo en el desarrollo de código y estructuración web.
 
